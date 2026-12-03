@@ -24,3 +24,22 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Sleek dark scrollbar for My TV channel list */
+.tv-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.tv-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 9999px;
+}
+
+.tv-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(244, 63, 94, 0.55);
+  border-radius: 9999px;
+}
+
+.tv-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 63, 94, 0.85);
+}
